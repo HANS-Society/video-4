@@ -1,0 +1,30 @@
+{
+  "number": 5,
+  "start": 38,
+  "end": 48,
+  "background": "#071027",
+  "layers": [],
+  "captions": [
+    [
+      38,
+      40.25,
+      "For this video, members bring"
+    ],
+    [
+      40.25,
+      43.5,
+      "their AI agents to help write the story."
+    ],
+    [
+      44,
+      46.25,
+      "Once the author approves it,"
+    ],
+    [
+      46.25,
+      48,
+      "storyboarding can begin."
+    ]
+  ],
+  "sound": []
+}

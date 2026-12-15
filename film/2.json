@@ -1,0 +1,30 @@
+{
+  "number": 2,
+  "start": 6,
+  "end": 16,
+  "background": "#071027",
+  "layers": [],
+  "captions": [
+    [
+      6.25,
+      8.5,
+      "The Hivemind is HANS Society’s idea board."
+    ],
+    [
+      8.75,
+      10.25,
+      "Pick a room, tap Create"
+    ],
+    [
+      10.25,
+      12,
+      "and tell people"
+    ],
+    [
+      12,
+      14.5,
+      "what you’d like to make."
+    ]
+  ],
+  "sound": []
+}

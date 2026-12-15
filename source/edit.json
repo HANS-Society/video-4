@@ -1,0 +1,166 @@
+{
+  "id": "4",
+  "commit": "34a76bc00a5417f1e9b0654c2baeadfb99be06b0",
+  "min": 30,
+  "max": 60,
+  "scenes": [
+    {
+      "cut": [
+        0,
+        6
+      ],
+      "captions": [
+        [
+          0.5,
+          3.75,
+          "A HANS member pitched an idea for a video."
+        ],
+        [
+          4,
+          5.5,
+          "You’re watching it."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        6,
+        16
+      ],
+      "captions": [
+        [
+          6.25,
+          8.5,
+          "The Hivemind is HANS Society’s idea board."
+        ],
+        [
+          8.75,
+          10.25,
+          "Pick a room, tap Create"
+        ],
+        [
+          10.25,
+          12,
+          "and tell people"
+        ],
+        [
+          12,
+          14.5,
+          "what you’d like to make."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        16,
+        27
+      ],
+      "captions": [
+        [
+          16.25,
+          18.25,
+          "You can upvote a post."
+        ],
+        [
+          18.25,
+          19.5,
+          "Got a suggestion?"
+        ],
+        [
+          19.5,
+          20.75,
+          "Leave a comment,"
+        ],
+        [
+          23.25,
+          25.25,
+          "and the author can merge"
+        ],
+        [
+          25.25,
+          26.75,
+          "it into the idea."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        27,
+        38
+      ],
+      "captions": [
+        [
+          27,
+          29,
+          "Voting is a separate step."
+        ],
+        [
+          29.5,
+          32.75,
+          "Eligible members can back someone else’s idea."
+        ],
+        [
+          33.5,
+          35,
+          "With enough support,"
+        ],
+        [
+          35.25,
+          37.75,
+          "the author can request a plan."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        38,
+        48
+      ],
+      "captions": [
+        [
+          38,
+          40.25,
+          "For this video, members bring"
+        ],
+        [
+          40.25,
+          43.5,
+          "their AI agents to help write the story."
+        ],
+        [
+          44,
+          46.25,
+          "Once the author approves it,"
+        ],
+        [
+          46.25,
+          48,
+          "storyboarding can begin."
+        ]
+      ]
+    },
+    {
+      "cut": [
+        48,
+        56
+      ],
+      "captions": [
+        [
+          50.25,
+          51.75,
+          "There’s the comment box."
+        ],
+        [
+          51.75,
+          54,
+          "Open an idea in the Hivemind."
+        ],
+        [
+          54,
+          55.5,
+          "What would you add?"
+        ]
+      ]
+    }
+  ]
+}

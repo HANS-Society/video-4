@@ -1,0 +1,35 @@
+{
+  "number": 3,
+  "start": 16,
+  "end": 27,
+  "background": "#071027",
+  "layers": [],
+  "captions": [
+    [
+      16.25,
+      18.25,
+      "You can upvote a post."
+    ],
+    [
+      18.25,
+      19.5,
+      "Got a suggestion?"
+    ],
+    [
+      19.5,
+      20.75,
+      "Leave a comment,"
+    ],
+    [
+      23.25,
+      25.25,
+      "and the author can merge"
+    ],
+    [
+      25.25,
+      26.75,
+      "it into the idea."
+    ]
+  ],
+  "sound": []
+}

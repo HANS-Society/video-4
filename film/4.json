@@ -1,0 +1,30 @@
+{
+  "number": 4,
+  "start": 27,
+  "end": 38,
+  "background": "#071027",
+  "layers": [],
+  "captions": [
+    [
+      27,
+      29,
+      "Voting is a separate step."
+    ],
+    [
+      29.5,
+      32.75,
+      "Eligible members can back someone else’s idea."
+    ],
+    [
+      33.5,
+      35,
+      "With enough support,"
+    ],
+    [
+      35.25,
+      37.75,
+      "the author can request a plan."
+    ]
+  ],
+  "sound": []
+}

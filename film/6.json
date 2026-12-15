@@ -1,0 +1,25 @@
+{
+  "number": 6,
+  "start": 48,
+  "end": 56,
+  "background": "#071027",
+  "layers": [],
+  "captions": [
+    [
+      50.25,
+      51.75,
+      "There’s the comment box."
+    ],
+    [
+      51.75,
+      54,
+      "Open an idea in the Hivemind."
+    ],
+    [
+      54,
+      55.5,
+      "What would you add?"
+    ]
+  ],
+  "sound": []
+}
