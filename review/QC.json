@@ -1,39 +1,39 @@
 {
-  "cut": "",
-  "browser": "",
-  "width": null,
-  "verdict": "",
-  "tldr": "",
+  "cut": "92773449771d6e9fa6b995899ae33eeb9e691c56758b6eb8eadc054a5c42b53e",
+  "browser": "Brave (Chromium 159, isolated profile, 390 × 844 CSS px)",
+  "width": 390,
+  "verdict": "ready",
+  "tldr": "Ready for studio finishing. On mute I could see how a reader’s suggestion changed this film. A newcomer can pick a room, use Create to pitch an idea, or open someone else’s idea and add a comment. I could distinguish an upvote from a later support vote. I checked the sound cues against the silent picture.",
   "notes": [
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 2.8,
+      "saw": "The top and bottom fold in around “The Hivemind”. I can still read the title as “Content Corner” appears above it. The card stays put through “You’re watching it.”",
+      "check": "The two cursor flashes line up with the 0.25 and 1.00 key cues. The fold on “idea” needs no sound. The title never disappears, and the clear half-second before the rewind gave me time to connect this film to the post. All 22 captions match the signed lines and times."
     },
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 13.7,
+      "saw": "The author’s white arrow opens Content Corner, then Create. After selecting Video it crosses the end of “30–60 sec” on its way to the right edge of the button. Both choices have white outlines before Post.",
+      "check": "At 320 px the duration is readable before the crossing and clear again by 13.80, ahead of the 14.00 tap. The 15.25 Post knock matches the dip and the card returns to its opening position. A local read-aloud needed brisk pacing from the idea board line through “Pick a room, tap Create”."
     },
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 18.53,
+      "saw": "After the up arrow fills, the blue circle nearly leaves at the right edge. It hooks back into “Add a comment”. The reader types “Show new members where to leave a comment.” The blue tip taps Comment and the white arrow takes over at Merge.",
+      "check": "The 20.75–23.25 narration gap leaves both lines readable. The click at 23.00 is separate from Merge at 24.44. The blue underline kept “where to leave a comment.” in sight as the author typed “Show them” above it and pressed Post at 26.25."
     },
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 30.75,
+      "saw": "The card climbs twice and gains “In voting”. The reader’s blue dot presses “Vote to support”. It becomes “Supporting” with a check. The bar moves only a short way. Other dots close the gap to the white mark.",
+      "check": "The label, fresh press and partial fill distinguish this vote from the earlier upvote. The mark flashes once on the 34.75 chime cue. Only then does the white arrow come in to press “Submit for spec” at 37.50. The meter is unnumbered and voters stay anonymous."
     },
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 42.43,
+      "saw": "The underline lands in the same place across the cut to Open builds. A fingertip opens the pencil task. On Storyline the typing dots and pencil work together. I can read both phrases before the line slides up to “Show the comment box.”",
+      "check": "The scratch cues end as the pencil lifts. The white arrow follows the words and fills the tick at 45.50. The page stays whole until the paper cue at 46.25. I counted six panels at 47.10. The first is centred across the cut."
     },
     {
-      "at": null,
-      "saw": "",
-      "check": ""
+      "at": 54,
+      "saw": "The opening title returns at 48.50. The pullback reveals a folded map labelled “A map of member meetups”. The caret is inside “Add a comment” on this different idea, with the blue underline resting below the empty field.",
+      "check": "The key cues at 48.75 and 49.50 repeat the opening spacing. Across the final 60 frames the caret blinks twice, half a second on and half off. No pointer returns. The last question clears at 55.50, leaving the prompt readable for the last half-second of the music cue."
     }
   ],
   "corrections": []
